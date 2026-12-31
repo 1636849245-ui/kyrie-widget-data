@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "series": "都铎王朝",
+  "episodes": [
+    {
+      "n": 5,
+      "title": "第五讲 · 爱德华六世",
+      "years": "1547–1553",
+      "desc": "萨默塞特与诺森伯兰",
+      "durationSec": 1786,
+      "file": "ep05.mp3",
+      "size": 14291260,
+      "sha256": "576884965a81c41dc519017d2d693183c89154c10ac258e8fe689458913da5c2",
+      "encoding": "base64-parts",
+      "parts": [
+        "ep05.mp3.b64.001",
+        "ep05.mp3.b64.002",
+        "ep05.mp3.b64.003",
+        "ep05.mp3.b64.004",
+        "ep05.mp3.b64.005",
+        "ep05.mp3.b64.006",
+        "ep05.mp3.b64.007",
+        "ep05.mp3.b64.008",
+        "ep05.mp3.b64.009",
+        "ep05.mp3.b64.010"
+      ]
+    },
+    {
+      "n": 6,
+      "title": "第六讲 · 玛丽一世",
+      "years": "1553–1558",
+      "desc": "与西班牙联姻",
+      "durationSec": 2577,
+      "file": "ep06.mp3",
+      "size": 20617081,
+      "sha256": "60d90c5dfc5f778acdf56f7fa099e7e0a166305c2fab058a4154d436e25bce53",
+      "encoding": "base64-parts",
+      "parts": [
+        "ep06.mp3.b64.001",
+        "ep06.mp3.b64.002",
+        "ep06.mp3.b64.003",
+        "ep06.mp3.b64.004",
+        "ep06.mp3.b64.005",
+        "ep06.mp3.b64.006",
+        "ep06.mp3.b64.007",
+        "ep06.mp3.b64.008",
+        "ep06.mp3.b64.009",
+        "ep06.mp3.b64.010",
+        "ep06.mp3.b64.011",
+        "ep06.mp3.b64.012",
+        "ep06.mp3.b64.013",
+        "ep06.mp3.b64.014"
+      ]
+    }
+  ]
+}
